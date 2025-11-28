@@ -18,6 +18,11 @@ public class Employee {
         this.salary = salary;
     }
 
+
+    public void printShortInfo() {
+        System.out.println(surname + " " + salary);
+    }
+
     //реализация equals()
     @Override
     public boolean equals(Object obj) {
@@ -26,15 +31,16 @@ public class Employee {
             return false;
         }
         Employee employee = (Employee) obj;
-        return salary   == employee.salary;
+        return salary == employee.salary;
     }
 
     //реализация toString()
     @Override
     public String toString() {
-        return "ФИО " + getSurname() + " " + getName() + " " + getMidname() + " " + " " +
+        return "ID= " + id + " ФИО " + getSurname() + " " + getName() + " " + getMidname() + " " + " " +
                 "отдел № " + getDepartment() + " зарплата = " + getSalary();
     }
+
     //геттеры
     public String getSurname() {
         return surname;
@@ -55,6 +61,11 @@ public class Employee {
     public int getSalary() {
         return salary;
     }
+
+    public int getId() {
+        return id;
+    }
+
     //сеттеры
     public void setDepartment(int department) {
         this.department = department;
